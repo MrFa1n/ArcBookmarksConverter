@@ -1,5 +1,9 @@
 # Arc Bookmarks Converter
 
+<p align="center">
+  <a href="https://boosty.to/mrfa1n/donate"><img src="assets/badges/boosty.svg" alt="Support Arc Bookmarks Converter on Boosty"></a>
+</p>
+
 Export [Arc browser](https://arc.net/)'s sidebar (spaces, folders, pinned and
 regular tabs) into a standard Netscape bookmarks HTML file that any browser —
 Chrome, Firefox, Safari, Edge, Brave, etc. — can import.

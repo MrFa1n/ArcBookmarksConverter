@@ -1,5 +1,9 @@
 # Arc Bookmarks Converter
 
+<p align="center">
+  <a href="https://boosty.to/mrfa1n/donate"><img src="assets/badges/boosty.svg" alt="Поддержать Arc Bookmarks Converter на Boosty"></a>
+</p>
+
 Экспорт боковой панели [браузера Arc](https://arc.net/) (пространства, папки,
 закреплённые и обычные вкладки) в стандартный файл закладок формата Netscape
 HTML, который умеет импортировать любой браузер — Chrome, Firefox, Safari,
